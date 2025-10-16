@@ -1,0 +1,89 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Postman_clone_api",
+    "version": "1.0.0",
+    "description": "Simple Swagger docs for Postman Clone......."
+  },
+  "servers": [
+    {
+      "url": "http://localhost:5000"
+    }
+  ],
+  "paths": {
+    "/auth/signup":{
+      "post":{
+        "summary":"User signup--",
+        "description": "Create new user account",
+        "responses":{
+          "201":{"description":"User Created..."},
+          "400":{"description":"Error"}
+        }
+      }
+    },
+    "/auth/login":{
+      "post":{
+        "summary": "User Login",
+    "description": "Login and get JWT token",
+    "responses": {
+      "200": { "description": "Login successful" },
+      "401": { "description": "Invalid credentials" }
+        }
+      }
+    },
+
+    "/user": {
+       "get": {
+        "summary": "Get user details",
+      "description": "Returns logged-in user info",
+      "responses": {
+      "200": { "description": "User details fetched" }
+      }
+     }
+    },
+     "/workspaces": {
+      "get": { "summary": "Get all workspaces", "responses": { "200": { "description": "All workspaces" } } },
+      "post": { "summary": "Create workspace", "responses": { "201": { "description": "Workspace created" } } }
+    },
+    "/workspaces/{id}": {
+      "put": { "summary": "Update workspace", "responses": { "200": { "description": "Workspace updated" } } },
+      "delete": { "summary": "Delete workspace", "responses": { "200": { "description": "Workspace deleted" } } }
+    },
+    "/collections": {
+      "get": { "summary": "Get all collections", "responses": { "200": { "description": "All collections" } } },
+      "post": { "summary": "Create collection", "responses": { "201": { "description": "Collection created" } } }
+    },
+    "/collections/{id}": {
+      "put": { "summary": "Update collection", "responses": { "200": { "description": "Collection updated" } } },
+      "delete": { "summary": "Delete collection", "responses": { "200": { "description": "Collection deleted" } } }
+    },
+    "/requests": {
+      "get": { "summary": "Get all requests", "responses": { "200": { "description": "All requests" } } },
+      "post": { "summary": "Create new request", "responses": { "201": { "description": "Request created" } } }
+    },
+    "/requests/{id}": {
+      "put": { "summary": "Update request", "responses": { "200": { "description": "Request updated" } } },
+      "delete": { "summary": "Delete request", "responses": { "200": { "description": "Request deleted" } } }
+    },
+    "/responses": {
+      "get": { "summary": "Get all responses", "responses": { "200": { "description": "All responses" } } }
+    },
+    "/environments": {
+      "get": { "summary": "Get environments", "responses": { "200": { "description": "All environments" } } },
+      "post": { "summary": "Create environment", "responses": { "201": { "description": "Environment created" } } }
+    },
+    "/variables": {
+      "get": { "summary": "Get variables", "responses": { "200": { "description": "All variables" } } },
+      "post": { "summary": "Create variable", "responses": { "201": { "description": "Variable created" } } }
+    },
+    "/history": {
+      "get": { "summary": "Get history", "responses": { "200": { "description": "History list" } } }
+    },
+    "/workspace_members": {
+      "get": { "summary": "Get workspace members", "responses": { "200": { "description": "All members" } } },
+      "post": { "summary": "Add member", "responses": { "201": { "description": "Member added" } } }
+    }
+  }
+}
+
+   
